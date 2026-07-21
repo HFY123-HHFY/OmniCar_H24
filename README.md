@@ -1,8 +1,8 @@
 # OmniCar_H24 — 2024年湖北省电赛H题自动行驶小车 ⚡
 
-1.底层通用架构: [OmniLayer](https://github.com/HFY123-HHFY/OmniLayer.git) 分层架构框架
-2.MSPM0 专用平台封装: [OmniM0](https://github.com/HFY123-HHFY/OmniM0.git) 基于 OmniLayer 二次封装构建的 TI MSPM0G3507 单平台嵌入式项目。
-3.电赛应用工程：[OmniCar_H24]（基于 OmniM0 开发，2024 湖北省电赛 H 题小车，主控 TI MSPM0G3507）
+- 1.底层通用架构: [OmniLayer](https://github.com/HFY123-HHFY/OmniLayer.git) 分层架构框架
+- 2.MSPM0 专用平台封装: [OmniM0](https://github.com/HFY123-HHFY/OmniM0.git) 基于 OmniLayer 二次封装构建的 TI MSPM0G3507 单平台嵌入式项目。
+- 3.电赛应用工程：[OmniCar_H24]（基于 OmniM0 开发，2024 湖北省电赛 H 题小车，主控 TI MSPM0G3507）
 
 ## 🚀 项目定位
 
